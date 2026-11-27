@@ -1,0 +1,1361 @@
+{
+  "appVersion" : "1.0",
+  "checkIns" : [
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-03",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 1,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-04",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-05",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-06",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-07",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 3,
+        "brain_fog" : 3,
+        "fatigue" : 3,
+        "hot_flushes" : 3,
+        "joint_aches" : 3,
+        "night_sweats" : 3,
+        "trouble_falling_asleep" : 3,
+        "waking_at_night" : 3
+      }
+    },
+    {
+      "bleeding" : 3,
+      "day" : "2026-10-08",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 3,
+      "day" : "2026-10-09",
+      "factors" : [
+        "caffeine",
+        "stress"
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 2,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 2,
+      "day" : "2026-10-10",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 1,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 2,
+      "day" : "2026-10-11",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 2,
+      "day" : "2026-10-12",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-13",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-14",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 3,
+        "brain_fog" : 3,
+        "fatigue" : 3,
+        "hot_flushes" : 3,
+        "joint_aches" : 3,
+        "night_sweats" : 3,
+        "trouble_falling_asleep" : 3,
+        "waking_at_night" : 3
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-15",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-16",
+      "factors" : [
+        "caffeine",
+        "stress"
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 2,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-17",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 1,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-18",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-19",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-20",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-21",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 3,
+        "brain_fog" : 3,
+        "fatigue" : 3,
+        "hot_flushes" : 3,
+        "joint_aches" : 3,
+        "night_sweats" : 3,
+        "trouble_falling_asleep" : 3,
+        "waking_at_night" : 3
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-22",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-23",
+      "factors" : [
+        "caffeine",
+        "poorSleep",
+        "stress"
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 2,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-24",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 1,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-26",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-27",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-28",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 3,
+        "brain_fog" : 3,
+        "fatigue" : 3,
+        "hot_flushes" : 3,
+        "joint_aches" : 3,
+        "night_sweats" : 3,
+        "trouble_falling_asleep" : 3,
+        "waking_at_night" : 3
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-29",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-30",
+      "factors" : [
+        "caffeine",
+        "stress"
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 2,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-10-31",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-01",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-02",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-03",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 2,
+        "joint_aches" : 1,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-04",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 3,
+        "brain_fog" : 2,
+        "fatigue" : 3,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 3,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 3,
+      "day" : "2026-11-05",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 3,
+      "day" : "2026-11-06",
+      "factors" : [
+        "caffeine",
+        "stress"
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 1,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 2,
+      "day" : "2026-11-08",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 0,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 2,
+      "day" : "2026-11-09",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-10",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-11",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 3,
+        "fatigue" : 2,
+        "hot_flushes" : 2,
+        "joint_aches" : 3,
+        "night_sweats" : 3,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 3
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-12",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-13",
+      "factors" : [
+        "caffeine",
+        "stress"
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-14",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-15",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-16",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 1,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-17",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 1,
+        "hot_flushes" : 2,
+        "joint_aches" : 1,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 1,
+      "day" : "2026-11-18",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 3,
+        "brain_fog" : 2,
+        "fatigue" : 3,
+        "hot_flushes" : 3,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 3,
+        "waking_at_night" : 2
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-19",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 2,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 1,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-20",
+      "factors" : [
+        "caffeine",
+        "stress"
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 1,
+        "brain_fog" : 1,
+        "fatigue" : 1,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-21",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 1,
+        "fatigue" : 1,
+        "hot_flushes" : 2,
+        "joint_aches" : 2,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-22",
+      "factors" : [
+        "poorSleep"
+      ],
+      "impact" : 2,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 0,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 0,
+        "waking_at_night" : 1
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-23",
+      "factors" : [
+
+      ],
+      "impact" : 1,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 0,
+        "hot_flushes" : 2,
+        "joint_aches" : 2,
+        "night_sweats" : 2,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-24",
+      "factors" : [
+
+      ],
+      "impact" : 0,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 0,
+        "brain_fog" : 0,
+        "fatigue" : 2,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 1,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-25",
+      "factors" : [
+
+      ],
+      "impact" : 3,
+      "note" : "",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 3,
+        "fatigue" : 2,
+        "hot_flushes" : 2,
+        "joint_aches" : 3,
+        "night_sweats" : 3,
+        "trouble_falling_asleep" : 2,
+        "waking_at_night" : 3
+      }
+    },
+    {
+      "bleeding" : 0,
+      "day" : "2026-11-26",
+      "factors" : [
+
+      ],
+      "impact" : 2,
+      "note" : "Woke at 3am twice. Slow start at work.",
+      "ratings" : {
+        "anxiety" : 2,
+        "brain_fog" : 1,
+        "fatigue" : 0,
+        "hot_flushes" : 3,
+        "joint_aches" : 0,
+        "night_sweats" : 0,
+        "trouble_falling_asleep" : 1,
+        "waking_at_night" : 0
+      }
+    }
+  ],
+  "episodes" : [
+    {
+      "at" : "2026-11-13T08:33:17Z",
+      "id" : "82C8A46C-FDA0-48F0-AB9C-ACDE542ABD05",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-13T23:33:17Z",
+      "id" : "0AA70750-AB84-450B-A76C-D48049E1244F",
+      "intensity" : 2,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-14T08:33:17Z",
+      "id" : "B57D2B69-363E-421A-8F8D-E74E8409F9CD",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-14T15:03:17Z",
+      "id" : "9549B767-0235-4CE4-A595-D7D71667426F",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-15T15:03:17Z",
+      "id" : "AAF65847-4DAC-4BFF-B486-DAD07EEC55EF",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-15T23:33:17Z",
+      "id" : "702647CA-9FC2-473C-AA93-4244645E1C96",
+      "intensity" : 3,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-16T08:33:17Z",
+      "id" : "12279287-9B35-4C0A-8FCF-7DCFA0BD9F32",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-16T23:33:17Z",
+      "id" : "5CEB601B-B363-460D-AACE-AF9D8EF3649B",
+      "intensity" : 2,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-17T08:33:17Z",
+      "id" : "FB026DB7-FD75-4091-AA61-80A90A520483",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-17T15:03:17Z",
+      "id" : "999CD1CC-A28F-47C1-8957-37545C35BF1A",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-18T15:03:17Z",
+      "id" : "42FB0B24-4973-463E-B656-A2B5DD911D1E",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-18T23:33:17Z",
+      "id" : "1C582436-61AD-46B3-ACEE-5900AEDC1439",
+      "intensity" : 3,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-19T08:33:17Z",
+      "id" : "99449BC4-9872-41D2-94AA-D4FDA83D34E2",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-19T23:33:17Z",
+      "id" : "3D975B69-5AB0-47B1-A437-FCE094C3B211",
+      "intensity" : 2,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-20T08:33:17Z",
+      "id" : "ABFED064-E7AE-4F32-9B46-27CA91C8E687",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-20T15:03:17Z",
+      "id" : "80AACC46-8913-42D0-924F-7766BA0BD2C2",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-21T15:03:17Z",
+      "id" : "EB8650C3-8054-4B7B-9548-413C3B231F97",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-21T23:33:17Z",
+      "id" : "193B807D-B9FD-453E-8BA0-401E1F7F7E7D",
+      "intensity" : 3,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-22T08:33:17Z",
+      "id" : "A66F9F90-B1C1-4209-A8E1-C3E7FE122D65",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-22T23:33:17Z",
+      "id" : "CD26E5DD-ADEB-4653-A5E0-44424650CA44",
+      "intensity" : 2,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-23T08:33:17Z",
+      "id" : "9BA32A44-CE84-4740-8056-3D140BEDE7FA",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-23T15:03:17Z",
+      "id" : "9C164935-6D51-4981-B6BC-202CB98C2D08",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-24T15:03:17Z",
+      "id" : "EEF8CBD0-0A7D-4702-9AFE-A6145DA14ED1",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-24T23:33:17Z",
+      "id" : "C13C86DA-94D7-4A98-A404-1B8572EB950F",
+      "intensity" : 3,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-25T08:33:17Z",
+      "id" : "FE272951-7EAF-4557-B9CF-C8242C37A539",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-25T23:33:17Z",
+      "id" : "B0F85949-0F9B-42AA-8745-37CDA9A7B60C",
+      "intensity" : 2,
+      "kind" : "nightSweat",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-26T08:33:17Z",
+      "id" : "5B9A2BB0-3695-4CA6-ADB7-F85484AAF579",
+      "intensity" : 2,
+      "kind" : "hotFlush",
+      "source" : "app"
+    },
+    {
+      "at" : "2026-11-26T15:03:17Z",
+      "id" : "4BD4C615-775B-4D21-A11A-416077F90796",
+      "intensity" : 3,
+      "kind" : "hotFlush",
+      "source" : "app"
+    }
+  ],
+  "exportedAt" : "2026-11-27T13:33:17Z",
+  "formatVersion" : 1,
+  "medications" : [
+    {
+      "howTaken" : "Daily",
+      "id" : "65C71A73-ADE7-4709-A5E2-4038C710B7BB",
+      "kind" : "supplement",
+      "name" : "Vitamin D",
+      "started" : "2026-10-03"
+    },
+    {
+      "howTaken" : "As prescribed",
+      "id" : "9E31412E-676C-4197-BAA1-ADA650CD543C",
+      "kind" : "prescribed",
+      "name" : "Hormone patch",
+      "started" : "2026-10-30"
+    }
+  ],
+  "profile" : {
+    "age" : 49,
+    "region" : "US",
+    "trackedSymptomIDs" : [
+      "trouble_falling_asleep",
+      "waking_at_night",
+      "fatigue",
+      "night_sweats",
+      "hot_flushes",
+      "brain_fog",
+      "anxiety",
+      "joint_aches"
+    ]
+  },
+  "questionnaires" : [
+    {
+      "answers" : [
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        1,
+        2,
+        3
+      ],
+      "day" : "2026-10-02"
+    },
+    {
+      "answers" : [
+        3,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        1,
+        2,
+        3
+      ],
+      "day" : "2026-10-16"
+    },
+    {
+      "answers" : [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      "day" : "2026-10-30"
+    },
+    {
+      "answers" : [
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "day" : "2026-11-13"
+    }
+  ],
+  "questions" : [
+    {
+      "asked" : false,
+      "id" : "E9D0E20B-5B75-4BEA-853D-8BF7DA4A5ED4",
+      "rank" : 0,
+      "text" : "Could my sleep problems be linked to perimenopause?"
+    },
+    {
+      "asked" : false,
+      "id" : "110E6BD3-7D8C-4F1F-B917-78E4C502F802",
+      "rank" : 1,
+      "text" : "What are my options if the patches irritate my skin?"
+    },
+    {
+      "asked" : false,
+      "id" : "C20E8CAC-BDB7-4BFD-86D4-1D9143037717",
+      "rank" : 2,
+      "text" : "Should we check my iron after the heavy periods?"
+    }
+  ],
+  "visits" : [
+    {
+      "clinician" : "Dr. Patel",
+      "day" : "2026-10-28",
+      "decisions" : [
+        "bloodTests",
+        "startedTreatment"
+      ],
+      "followUp" : "2026-12-04",
+      "id" : "DFF33EF9-194E-41EA-82A6-D66FE901D79D",
+      "outcome" : "Talked through options. Blood tests next week.",
+      "reason" : "Sleep and hot flashes since spring",
+      "takenSeriously" : "partly"
+    },
+    {
+      "clinician" : "Dr. Patel",
+      "day" : "2026-12-04",
+      "decisions" : [
+
+      ],
+      "id" : "DFD14978-5F12-436C-80A6-BAF2FF2AA4D7",
+      "outcome" : "",
+      "reason" : "Follow-up after six weeks"
+    }
+  ]
+}
